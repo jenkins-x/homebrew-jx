@@ -1,9 +1,9 @@
 cask "jx" do
   arch arm: "arm64", intel: "amd64"
 
-  version "3.17.145"
-  sha256 arm:   "7f70f8f6020e947da8cc8171146ab9ad62ce8e52de194f01bcf0288078543c62",
-         intel: "50fb4cc4c14e82c169e1a0e98ce3a2e4d5d37792f42ac099e586ffc63e72cac4"
+  version "3.17.149"
+  sha256 arm:   "663580cdb83ffe4085a9030b377f855f1b6e1a259fa8d2d789e03a277e68d25c",
+         intel: "5cc2485e9473db0caed3299e22d712f6de6c420377e181ed94fd15816740905d"
 
   url "http://github.com/jenkins-x/jx/releases/download/v#{version}/jx-darwin-#{arch}.tar.gz"
 
